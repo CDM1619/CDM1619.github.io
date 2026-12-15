@@ -34,7 +34,7 @@ I am a Ph.D. student at the Institute for Artificial Intelligence, Peking Univer
 <!--
 # 📝 Publications (First & Co-First Author)
 -->
-# 📝 Publications <span style="font-size: 0.45em; font-weight: 400; color: #000; margin-left: 0.8em; padding-left: 1em; border-left: 1px solid #bbb; vertical-align: middle;">First &amp; Co-First</span>
+# 📝 Publications <span style="font-size: 0.55em; font-weight: 400; color: #000; margin-left: 0.8em; padding-left: 1em; border-left: 1px solid #bbb; vertical-align: middle;">First <span style="font-family: Georgia, 'Times New Roman', serif; font-weight: 400;">&amp;</span> Co-First</span>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2025</div><img src='images/packing.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
