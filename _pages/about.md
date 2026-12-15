@@ -97,7 +97,7 @@ This work has been covered by: <br>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/Rigidity of Spherical Codes.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Rigidity and Infinitesimal Rigidity of Spherical Codes](https://ieeexplore.ieee.org/document/11523653)
+[Rigidity and Infinitesimal Rigidity of Spherical Codes](https://arxiv.org/abs/2612.21204)
 
 **Chengdong Ma**, Théo Tao Zhaowei, Pengyu Li, Yuan Qi, Yaodong Yang
 
