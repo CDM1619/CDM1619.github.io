@@ -41,7 +41,7 @@ I am a Ph.D. student at the Institute for Artificial Intelligence, Peking Univer
 
 [Finding Kissing Numbers with Game-theoretic Reinforcement Learning](https://arxiv.org/abs/2511.13391)
 
-**Chengdong Ma\***, Théo Tao Zhaowei\*, Pengyu Li\*, Minghao Liu, Haojun Chen, Zihao Mao, Yuan Cheng, Yuan Qi, Yaodong Yang
+**Chengdong Ma**, Théo Tao Zhaowei\*, Pengyu Li\*, Minghao Liu, Haojun Chen, Zihao Mao, Yuan Cheng, Yuan Qi, Yaodong Yang
 
 
 
@@ -67,7 +67,7 @@ This work has been covered by: <br>
 
 [Efficient and Scalable Reinforcement Learning for Large-scale Network Control](https://www.nature.com/articles/s42256-024-00879-7)
 
-**Chengdong Ma\***, Aming Li\*, Yali Du\*, Hao Dong, Yaodong Yang  <be>
+**Chengdong Ma**, Aming Li\*, Yali Du\*, Hao Dong, Yaodong Yang  <be>
 
 
 
@@ -86,7 +86,7 @@ This work has been covered by: <br>
 
 [Evolving Diverse Red-team Language Models in Multi-round Multi-agent Games](https://ieeexplore.ieee.org/document/11523653)
 
-**Chengdong Ma\***, Ziran Yang\*, Hai Ci, Jun Gao, Minquan Gao, Xuehai Pan, Yaodong Yang
+**Chengdong Ma**, Ziran Yang\*, Hai Ci, Jun Gao, Minquan Gao, Xuehai Pan, Yaodong Yang
 
 </div>
 </div>
@@ -107,7 +107,7 @@ This work has been covered by: <br>
 
 [Game-Theoretic Multiagent Reinforcement Learning](https://arxiv.org/abs/2011.00583)
 
-Yaodong Yang\*, **Chengdong Ma\***, Zihan Ding, Stephen McAleer, Chi Jin, Jun Wang, Tuomas Sandholm
+Yaodong Yang, **Chengdong Ma\***, Zihan Ding, Stephen McAleer, Chi Jin, Jun Wang, Tuomas Sandholm
 
 </div>
 </div>
@@ -117,7 +117,7 @@ Yaodong Yang\*, **Chengdong Ma\***, Zihan Ding, Stephen McAleer, Chi Jin, Jun Wa
 
 [World Models Should Prioritize the Unification of Physical and Social Dynamics](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d0089c70e9fd42ebddd596d11af15e9e-Abstract-Position_Paper_Track.html)
 
-Xiaoyuan Zhang\*, **Chengdong Ma\***, Yizhe Huang, Weidong Huang, Siyuan Qi, Song-Chun Zhu, Xue Feng, Yaodong Yang
+Xiaoyuan Zhang, **Chengdong Ma\***, Yizhe Huang, Weidong Huang, Siyuan Qi, Song-Chun Zhu, Xue Feng, Yaodong Yang
 
 </div>
 </div>
@@ -128,7 +128,7 @@ Xiaoyuan Zhang\*, **Chengdong Ma\***, Yizhe Huang, Weidong Huang, Siyuan Qi, Son
 
 [Panacea: Pareto Alignment via Preference Adaptation for LLMs](https://proceedings.neurips.cc/paper_files/paper/2024/hash/89f39d0b3d49a47606a165eefba2778c-Abstract-Conference.html)
 
-Yifan Zhong\*, **Chengdong Ma\***, Xiaoyuan Zhang\*, Ziran Yang, Haojun Chen, Qingfu Zhang, Siyuan Qi, Yaodong Yang
+Yifan Zhong, **Chengdong Ma\***, Xiaoyuan Zhang\*, Ziran Yang, Haojun Chen, Qingfu Zhang, Siyuan Qi, Yaodong Yang
 
 </div>
 </div>
