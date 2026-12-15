@@ -31,9 +31,10 @@ I am a Ph.D. student at the Institute for Artificial Intelligence, Peking Univer
 - **_2024.07_**: &nbsp;🎉🎉 One paper gets accepted on **_Nature Machine Intelligence_**.
 -->
 
-
+<!--
 # 📝 Publications (First & Co-First Author)
-# 📝 Publications <span style="font-size: 0.55em; font-weight: 400; color: #888;">(Co-)First Author</span>
+-->
+# 📝 Publications <span style="font-size: 0.55em; font-weight: 400; color: #000;">First & Co-First</span>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2025</div><img src='images/packing.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
