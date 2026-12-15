@@ -33,6 +33,7 @@ I am a Ph.D. student at the Institute for Artificial Intelligence, Peking Univer
 
 
 # 📝 Publications (First & Co-First Author)
+# 📝 Publications <span style="font-size: 0.55em; font-weight: 400; color: #888;">(Co-)First Author</span>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2025</div><img src='images/packing.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
