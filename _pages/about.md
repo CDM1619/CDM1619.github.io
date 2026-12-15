@@ -55,10 +55,21 @@ This work has been covered by: <br>
 [英伟达技术博客 NVIDIA Blog](https://developer.nvidia.cn/blog/game-theoretic-reinforcement-learning-gpu-rewrites-300-year-kissing-number-problem/)<br>
 
 
+</div>
+</div>
 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/RTG.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Rigidity and Infinitesimal Rigidity of Spherical Codes](https://ieeexplore.ieee.org/document/11523653)
+
+**Chengdong Ma\**, Théo Tao Zhaowei, Pengyu Li, Yuan Qi, Yaodong Yang
 
 </div>
 </div>
+
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Nature Machine Intelligence</div><img src='images/NMI_fig.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
