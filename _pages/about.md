@@ -49,11 +49,12 @@ I am a Ph.D. student at the Institute for Artificial Intelligence, Peking Univer
 
 <b><i><span style="color:#000000;">Research Documentary: [English Version](https://www.youtube.com/watch?v=UA2OfJa4H84), [Chinese Version](https://www.bilibili.com/video/BV1GgAZzkEAe/?spm_id_from=333.1387.favlist.content.click&vd_source=072ee6c3b99fc631ef587312d04f1f7a)</span></i></b>
 
+<!--
 This work has been covered by: <br>
 [科技日报 Science and Technology Daily](https://mp.weixin.qq.com/s/Pc0yb6sRnvfmzhVz2qgzOw)<br>
 [麻省理工科技评论 MIT Technology Review](https://www.mittrchina.com/news/detail/15923)<br>
 [英伟达技术博客 NVIDIA Blog](https://developer.nvidia.cn/blog/game-theoretic-reinforcement-learning-gpu-rewrites-300-year-kissing-number-problem/)<br>
-
+-->
 
 </div>
 </div>
@@ -63,16 +64,15 @@ This work has been covered by: <br>
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Nature Machine Intelligence</div><img src='images/NMI_fig.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-<b><i><a href="images/UKRI-Best-Paper.html" style="color:#B22222; text-decoration: none;">UKRI 2026 Best Research Paper Award</a></i></b><br>
-
 [Efficient and Scalable Reinforcement Learning for Large-scale Network Control](https://www.nature.com/articles/s42256-024-00879-7)
 
 **Chengdong Ma**, Aming Li, Yali Du, Hao Dong, Yaodong Yang  <be>
 
-
+<!--
 This work has been covered by: <br>
 [新华网 XinHua Net](http://www.news.cn/tech/20240904/1eeb042bdd5f4c6187fe0e2aa31196db/c.html)<br>
 [科技日报 Science and Technology Daily](https://app.kjrb.com.cn/app/template/displayTemplate/news/newsDetail/136908.html?isDigital=true&isShare=true)<br>
+-->
 
 </div>
 </div>
