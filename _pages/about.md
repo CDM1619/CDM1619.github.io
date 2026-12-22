@@ -97,7 +97,7 @@ This work has been covered by: <br>
 
 [Rigidity and Infinitesimal Rigidity of Spherical Codes](https://arxiv.org/abs/2612.21204)
 
-**Chengdong Ma**, Théo Tao Zhaowei, Pengyu Li, Yuan Qi, Yaodong Yang
+**Chengdong Ma**, Pengyu Li, Théo Tao Zhaowei, Yuan Qi, Yaodong Yang
 
 </div>
 </div>
