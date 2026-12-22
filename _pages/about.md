@@ -62,6 +62,15 @@ This work has been covered by: <br>
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/Rigidity of Spherical Codes.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Rigidity and Infinitesimal Rigidity of Spherical Codes](https://arxiv.org/abs/2612.21204)
+
+**Chengdong Ma**, Pengyu Li, Théo Tao Zhaowei, Yuan Qi, Yaodong Yang
+
+</div>
+</div>
 
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Nature Machine Intelligence</div><img src='images/NMI_fig.png' alt="sym" width="100%"></div></div>
@@ -92,15 +101,6 @@ This work has been covered by: <br>
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/Rigidity of Spherical Codes.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Rigidity and Infinitesimal Rigidity of Spherical Codes](https://arxiv.org/abs/2612.21204)
-
-**Chengdong Ma**, Pengyu Li, Théo Tao Zhaowei, Yuan Qi, Yaodong Yang
-
-</div>
-</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Foundations and Trends in Machine Learning</div><img src='images/survey.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
