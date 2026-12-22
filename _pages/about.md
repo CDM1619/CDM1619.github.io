@@ -102,7 +102,7 @@ This work has been covered by: <br>
 
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Foundations and Trends in Machine Learning</div><img src='images/survey.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/survey.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Game-Theoretic Multiagent Reinforcement Learning](https://arxiv.org/abs/2011.00583)
