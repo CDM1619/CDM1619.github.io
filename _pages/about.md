@@ -70,9 +70,6 @@ This work has been covered by: <br>
 **Chengdong Ma**, Aming Li, Yali Du, Hao Dong, Yaodong Yang  <be>
 
 
-
-<b><i><a href="https://www.lib.pku.edu.cn/2xxzzfw/21xkqb/ESIgbyfw/ESIgbyfwnr/" style="color:#000000; text-decoration:none;">ESI Highly Cited Paper in Computer Science</a></i></b>
-
 This work has been covered by: <br>
 [新华网 XinHua Net](http://www.news.cn/tech/20240904/1eeb042bdd5f4c6187fe0e2aa31196db/c.html)<br>
 [科技日报 Science and Technology Daily](https://app.kjrb.com.cn/app/template/displayTemplate/news/newsDetail/136908.html?isDigital=true&isShare=true)<br>
